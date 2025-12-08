@@ -1,6 +1,6 @@
 const version = "v1.0.0"; // Update version here
 const fileName = "Banshi.apk";
-const baseURL = "https://github.com/VivekBansal1806/Banshi_Website/releases/download";
+const baseURL = "https://github.com/banshigroupofficial/Banshi_Website/releases/download";
 
 const downloadLink = `${baseURL}/${version}/${fileName}`;
 
